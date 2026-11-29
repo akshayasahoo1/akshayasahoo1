@@ -20,51 +20,10 @@
 
 <h3>Tech Stack</h3>
 
-<p><b>Languages</b></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,js" alt="Languages" /><br />
-  Java, Python, SQL, JavaScript
-</p>
-
-<p><b>Backend</b></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,hibernate" alt="Backend" /><br />
-  Spring Boot, Spring Security, JPA/Hibernate, REST APIs, JWT, Microservices, Java Concurrency, Multithreading
-</p>
-
-<p><b>Frontend</b></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind" alt="Frontend" /><br />
-  HTML5, CSS3, React.js, Tailwind CSS
-</p>
-
-<p><b>Databases</b></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,redis" alt="Databases" /><br />
-  PostgreSQL, Redis
-</p>
-
-<p><b>Testing</b></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=postman" alt="Testing" /><br />
-  JUnit 5, Mockito, Testcontainers, Postman
-</p>
-
-<p><b>DevOps</b></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,aws,linux,git" alt="DevOps" /><br />
-  Docker, GitHub Actions, AWS (EC2, S3, RDS), Linux, Git
-</p>
-
-<p><b>AI</b></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=openai" alt="AI" /><br />
-  LLM APIs, Prompt Engineering, RAG Basics
-</p>
-
-<p><b>Core CS</b></p>
-<p>
-  DSA, OOP/SOLID, Design Patterns, DBMS, OS, CN, System Design, LLD
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,python,js,html,css,react,tailwind,spring,hibernate,postgres,redis,postman,docker,githubactions,aws,linux,git,openai&perline=18" alt="Tech Stack" />
+  </a>
 </p>
 
 <h3>Featured Projects</h3>
